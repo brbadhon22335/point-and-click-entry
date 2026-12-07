@@ -1,0 +1,29 @@
+/* The Clockmaker's Cat — page shell. The game paints everything on one canvas;
+   this file only centres it on a deep-plum page and keeps the live region hidden. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #171226;
+}
+body {
+  display: grid;
+  place-items: center;
+}
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  touch-action: none;
+  cursor: default;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
